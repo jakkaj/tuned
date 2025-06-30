@@ -33,7 +33,7 @@
 			"version": "latest",
 			"dockerDashComposeVersion": "v2"
 		},
-		"ghcr.io/devcontainers/features/nvidia-cuda:1": {"cudaVersion": "12.1", "installToolkit": true}
+		"ghcr.io/devcontainers/features/nvidia-cuda:2": {"cudaVersion": "12.1", "installToolkit": true}
 		
 	},
 	"customizations": {
